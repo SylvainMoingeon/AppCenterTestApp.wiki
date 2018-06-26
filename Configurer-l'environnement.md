@@ -1,1 +1,0 @@
-## Ajouter le chemin du SDK android dans la variable d'environnement **ANDROID_HOME**
