@@ -23,10 +23,21 @@ Cependant, je ne suis pas équipé pour générer l'application iOS et n'ai pas 
 C'est amené à évoluer mais actuellement, l'application contient deux pages : 
 
 ### MainPage
-![MainPage](/images/MainPage.png)
+La fenêtre principale contient un champs de texte et un bouton "Plus" qui incrémente la valeur du champs de texte à chaque tap.
 
+[[images/MainPage.png]]
+
+
+**Règle métier :** on ne peut pas incrémenter une valeur égale ou supérieure à 10. Dans ce cas, le bouton "Plus" est désactivé.
+
+[[images/MainPagePlusButtonDisabled.png]]
+
+C'est ultra simple, mais invite déjà à une panoplie complète de tests !
 
 ### SecondPage
 
+Le bouton **Page suivante** de la page principale navigue vers la seconde page, pour l'instant vide.
 
+[[images/SecondPage.png]]
 
+C'est tout pour l'instant, mais il y déjà suffisament pour bien tester UITest et AppCenter et découvrir leurs éventuelles limites !
