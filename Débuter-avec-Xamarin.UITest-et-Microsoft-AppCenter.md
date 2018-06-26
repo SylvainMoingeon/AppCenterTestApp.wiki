@@ -23,7 +23,7 @@ Cependant, je ne suis pas équipé pour générer l'application iOS et n'ai pas 
 C'est amené à évoluer mais actuellement, l'application contient deux pages : 
 
 ### MainPage
-
+![MainPage](/images/MainPage.png)
 
 
 ### SecondPage
