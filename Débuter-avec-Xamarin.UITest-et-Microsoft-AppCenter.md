@@ -22,5 +22,11 @@ Cependant, je ne suis pas équipé pour générer l'application iOS et n'ai pas 
 ## L'application
 C'est amené à évoluer mais actuellement, l'application contient deux pages : 
 
+### MainPage
+
+
+
+### SecondPage
+
 
 
