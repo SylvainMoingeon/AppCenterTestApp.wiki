@@ -1,5 +1,3 @@
-# Débuter avec Xamarin.UITest et Microsoft AppCenter
-
 Ce wiki a principalement pour but de me servir de base de connaissance autour des Xamarin.UITest et de AppCenter.
 Je regrouperai ici toutes les ressources, découvertes et réflexions nécessaires à une bonne utilisation de ces deux outils.
 
