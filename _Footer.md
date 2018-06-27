@@ -6,3 +6,4 @@ Ressources :
 * [How not to write Xamarin UI Test !](https://blogs.msdn.microsoft.com/ganesh/2018/02/24/how-not-to-write-xamarin-ui-test/)
 * [Aide et conseils de l'équipe de AppCenter](https://intercom.help/appcenter)
 * [Get Element Properties In UITest In Xamarin](https://xamarinhelp.com/get-element-properties-uitest-xamarin/)
+* [Page Object Pattern In Xamarin UITest](https://xamarinhelp.com/page-object-pattern-will-make-better-xamarin-ui-automation-tester/)
