@@ -7,3 +7,4 @@ Ressources :
 * [Aide et conseils de l'équipe de AppCenter](https://intercom.help/appcenter)
 * [Get Element Properties In UITest In Xamarin](https://xamarinhelp.com/get-element-properties-uitest-xamarin/)
 * [Page Object Pattern In Xamarin UITest](https://xamarinhelp.com/page-object-pattern-will-make-better-xamarin-ui-automation-tester/)
+* [Building a Scalable Test Suite with Xamarin.UITest and Page Objects](https://danatxamarin.com/2015/05/12/building-a-scalable-test-suite-with-xamarin-uitest-and-page-objects/)
