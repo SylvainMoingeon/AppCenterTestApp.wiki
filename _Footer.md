@@ -4,3 +4,4 @@ Ressources :
 * [Documentation AppCenter](https://docs.microsoft.com/en-us/appcenter/)
 * [Running automated UI Tests in App Center](https://blogs.msdn.microsoft.com/dasanagu/2018/03/19/automateduitestsappcenter/)
 * [How not to write Xamarin UI Test !](https://blogs.msdn.microsoft.com/ganesh/2018/02/24/how-not-to-write-xamarin-ui-test/)
+* [Aide et conseils de l'équipe de AppCenter](https://intercom.help/appcenter)
