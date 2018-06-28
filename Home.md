@@ -1,5 +1,3 @@
-## Introduction
-
 Ce wiki me sert de base de connaissance, de pense-bête concernant mon apprentissage des Xamarin.UITest et de Microsoft AppCenter.
 
 Je regrouperai ici toutes les ressources, découvertes et réflexions nécessaires à une bonne utilisation de ces deux outils.
